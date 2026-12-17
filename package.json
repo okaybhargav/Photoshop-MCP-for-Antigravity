@@ -1,0 +1,16 @@
+{
+  "name": "photoshop-mcp",
+  "version": "1.0.0",
+  "description": "Local Model Context Protocol (MCP) server for Adobe Photoshop on Windows via COM ExtendScript bridge",
+  "main": "mcp-server/index.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node mcp-server/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.27.1"
+  },
+  "license": "MIT"
+}
